@@ -1,3 +1,4 @@
+package array_2D;
 class Identity{
     public static void main(String[] args) {
         int[][] matrix = new int[3][3];
