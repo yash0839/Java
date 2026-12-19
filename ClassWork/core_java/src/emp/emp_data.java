@@ -77,5 +77,15 @@ public class emp_data {
         for (int i = 0; i < employees.length; i++) {
             System.out.println(employees[i]);
         }
+
+
+        // find the higtest salary emp
+        for( int i =0; i< employees.length; i++){
+            if( employees[i].getSalary() > employees[0].getSalary()){
+                employees[0]= employees[i];
+            }
+        }
+        System.out.println("\nEmployee with highest salary:");
+        System.out.println(employees[0]);
     }
 }
