@@ -11,10 +11,6 @@ public abstract class Except2 {
             System.out.println(10/0);
         }catch(Exception e){
             System.out.println("exception handle");
-        }catch(NullPointerException e){
-            System.out.println("null used as refernce");
-        }catch(ArithmeticException e){
-            System.out.println("don't divited by 0");
         }
     }
     
